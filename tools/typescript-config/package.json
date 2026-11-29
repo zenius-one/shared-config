@@ -2,7 +2,7 @@
   "name": "@zenius-one/typescript-config",
   "version": "0.1.0",
   "description": "Shared tsconfig bases for Zenius repositories",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zenius-one/shared-config.git",
