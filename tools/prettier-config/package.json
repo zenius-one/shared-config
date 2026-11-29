@@ -2,7 +2,7 @@
   "name": "@zenius-one/prettier-config",
   "version": "0.1.0",
   "description": "Shared Prettier configuration for Zenius repositories",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "repository": {
     "type": "git",
