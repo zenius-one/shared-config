@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -e
+
+# Fast local feedback only; CI is the authoritative gate.
+STAGED_FILES=$(git diff --cached --name-only)
+STAGED_CHANGESET=$(echo "$STAGED_FILES" | grep -E '^\.changeset/.*\.md$' || true)
+
+if [ -z "$STAGED_CHANGESET" ] && echo "$STAGED_FILES" | grep -qE '^tools/'; then
+  echo ""
+  echo "ℹ️  No .changeset/*.md staged with this commit."
+  echo "👉 If this touches a published package, run 'pnpm changeset' and stage the generated file."
+fi
+
+exit 0

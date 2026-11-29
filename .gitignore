@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+*.pem
+
+# dependencies
+node_modules
+
+# monorepo
+.turbo
+
+# build output
+dist
+
+# debug
+*.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# local
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/worktrees
+.experiments
