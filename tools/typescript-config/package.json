@@ -1,0 +1,26 @@
+{
+  "name": "@zenius-one/typescript-config",
+  "version": "0.0.0",
+  "description": "Shared tsconfig bases for Zenius repositories",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenius-one/shared-config.git",
+    "directory": "tools/typescript-config"
+  },
+  "files": [
+    "base.json",
+    "nextjs.json",
+    "react-library.json"
+  ],
+  "scripts": {
+    "check-types": "tsc -p base.json --showConfig > /dev/null && tsc -p nextjs.json --showConfig > /dev/null && tsc -p react-library.json --showConfig > /dev/null"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  }
+}
