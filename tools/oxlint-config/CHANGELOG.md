@@ -1,5 +1,11 @@
 # @zenius-one/oxlint-config
 
+## 0.1.1
+
+### Patch Changes
+
+- [#3](https://github.com/zenius-one/shared-config/pull/3) [`ebdae3f`](https://github.com/zenius-one/shared-config/commit/ebdae3f4d585f00e90048c5d582b5960df99e7bd) Thanks [@jayantasamaddar](https://github.com/jayantasamaddar)! - Declare the MIT license in package metadata so it matches the published `LICENSE` file.
+
 ## 0.1.0
 
 ### Minor Changes
