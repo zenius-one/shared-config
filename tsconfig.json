@@ -1,3 +1,10 @@
 {
-  "extends": "@zenius-one/typescript-config/base.json"
+  "extends": "@zenius-one/typescript-config/base.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true
+  },
+  "include": ["oxlint.config.js", "prettier.config.mjs"],
+  "exclude": ["node_modules"]
 }
