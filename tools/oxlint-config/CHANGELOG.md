@@ -1,5 +1,13 @@
 # @zenius-one/oxlint-config
 
+## 0.1.3
+
+### Patch Changes
+
+- [#7](https://github.com/zenius-one/shared-config/pull/7) [`3bba4d7`](https://github.com/zenius-one/shared-config/commit/3bba4d77400fb6ceb16a6d47de28eeac4856a4b1) Thanks [@jayantasamaddar](https://github.com/jayantasamaddar)! - Removed `react/prop-types` from the `react-internal` and `next-js` presets. Oxlint has no such rule and refused to load a config that named it, even as `'off'`.
+  
+  Consumers: name your config `oxlint.config.ts`. Oxlint does not discover `oxlint.config.js`, so a preset extended there was never applied, and new warnings can appear once it is.
+
 ## 0.1.2
 
 ### Patch Changes
