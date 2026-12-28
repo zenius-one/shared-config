@@ -4,9 +4,10 @@ Shared [oxlint](https://oxc.rs/docs/guide/usage/linter.html) configuration. Requ
 
 ## Usage
 
-Add an `oxlint.config.js` next to your package's `package.json`:
+Add an `oxlint.config.ts` next to your package's `package.json`. The extension matters: oxlint does not discover
+`oxlint.config.js`, and lints with its own defaults without saying so.
 
-```js
+```ts
 import { defineConfig } from 'oxlint';
 
 import { config } from '@zenius-one/oxlint-config/react-internal';
